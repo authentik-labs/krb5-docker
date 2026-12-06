@@ -1,4 +1,4 @@
-FROM debian:13.7
+FROM debian:13.8
 
 ARG GIT_BUILD_HASH
 ARG VERSION
